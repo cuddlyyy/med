@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HONEY BRUTAL | О НАС</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="animations.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Exo+2:wght@900&family=Montserrat:wght@400;600;800&display=swap" rel="stylesheet">
+</head>
+<body class="dark-theme">
+    <div class="honeycomb-bg"></div>
+
+    <header class="glow-header">
+        <nav class="main-nav">
+            <div class="logo" id="logo">HONEY<span class="gold">BRUTAL</span></div>
+            <ul class="nav-links">
+                <li><a href="index.html" class="nav-link"><i class="fas fa-home"></i> ГЛАВНАЯ</a></li>
+                <li><a href="about.html" class="nav-link active"><i class="fas fa-skull"></i> О НАС</a></li>
+                <li><a href="contacts.html" class="nav-link"><i class="fas fa-phone"></i> КОНТАКТЫ</a></li>
+                <li>
+                    <a href="#" id="cart-toggle" class="nav-link cart-icon">
+                        <i class="fas fa-shopping-cart"></i>
+                        <span class="cart-pulse" id="cart-count">0</span>
+                    </a>
+                </li>
+            </ul>
+            <div class="burger" id="burger">
+                <div class="line1"></div>
+                <div class="line2"></div>
+                <div class="line3"></div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="about-page">
+        <section class="hero-section about-hero">
+            <h1 class="hero-title slide-in">МЫ НЕ ПРОСТО ПАСЕКА.<br>МЫ — <span class="gold">СИСТЕМА</span>.</h1>
+            <p class="hero-subtitle">Работаем жёстко. Без компромиссов. Только мёд.</p>
+        </section>
+
+        <section class="content-section">
+            <div class="about-card tilt-card">
+                <div class="about-img">
+                    <img src="assets/beekeeper.png" alt="Пасечник" class="float-anim-slow">
+                </div>
+                <div class="about-text">
+                    <h2><i class="fas fa-crosshairs"></i> НАША ФИЛОСОФИЯ</h2>
+                    <p>Мёд — это не бабушкин продукт. Это концентрат энергии природы, собранный в жёстких условиях. Наши пчёлы работают на грани, собирая нектар с диких полей и лесов, куда не доходят пестициды.</p>
+                    <p>Мы не греем мёд, не смешиваем сорта и не добавляем сахар. Это правила. Их нарушение — слабость.</p>
+                    <h2><i class="fas fa-history"></i> ИСТОРИЯ</h2>
+                    <p>Всё началось в 2010, когда основатель, бывший спортсмен, искал натуральный источник энергии без химии. Разочаровавшись в рынке, он создал свою пасеку с одним принципом: <span class="gold">МАКСИМАЛЬНАЯ МОЩНОСТЬ. МИНИМУМ ВМЕШАТЕЛЬСТВ.</span></p>
+                    <p>Сегодня HONEY BRUTAL — это сообщество, которое ценит силу, качество и настоящий вкус.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="glow-footer">
+        <p>HONEY BRUTAL © 2023 | ВСЁ ПО-НАСТОЯЩЕМУ</p>
+    </footer>
+
+    <!-- Модалки (те же, что на главной) -->
+    <div id="cart-modal" class="modal brutal-modal">
+        <div class="modal-content slide-in">
+            <span class="close">&times;</span>
+            <h2><i class="fas fa-box-open"></i> ТВОЯ ДОБЫЧА</h2>
+            <div id="cart-items" class="cart-items-list"></div>
+            <p id="cart-total" class="cart-total">ИТОГО: <span class="gold">0</span> ₽</p>
+            <button id="checkout-btn" class="checkout-btn pulse-red">ЗАФИКСИТЬ ЗАКУП</button>
+        </div>
+    </div>
+
+    <div id="order-modal" class="modal brutal-modal">
+        <div class="modal-content slide-in">
+            <span class="close-order">&times;</span>
+            <h2><i class="fas fa-phone-volume"></i> МЫ ТЕБЕ ПОЗВОНИМ</h2>
+            <p>Оставь контакты. Без спама, только по делу.</p>
+            <form id="order-form" class="brutal-form">
+                <input type="text" placeholder="ТВОЁ ИМЯ" required class="form-input">
+                <input type="tel" placeholder="ТВОЙ ТЕЛЕФОН" required class="form-input">
+                <button type="submit" class="form-submit">ОТПРАВИТЬ В БОЙ</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    <script src="animations.js"></script>
+</body>
+</html>
